@@ -110,6 +110,14 @@
                <p>Encode measures</p>
             </changeDesc>
          </change>
+         <change n="8" isodate="2026-12-23">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Encode measure 2</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -225,7 +233,9 @@
                      </staff>
                      <staff xml:id="measure-2-staff-3" n="3">
                         <layer xml:id="measure-2-layer-3" n="1">
-                           <mRest xml:id="measure-2-mRest-3"/>
+                           <note xml:id="b2a" dur="8" pname="a" oct="2"/>
+                           <note xml:id="b2b" dur="8" pname="c" oct="3"/>
+                           <note xml:id="b2c" dur="8" pname="d" oct="3"/>
                         </layer>
                      </staff>
                   </measure>
