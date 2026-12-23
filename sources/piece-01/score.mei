@@ -24,6 +24,9 @@
             <application version="1" xml:id="lets-encode">
                <name xml:id="name-1">Let's Encode!</name>
             </application>
+            <application xml:id="app-mei-friend">
+               <name>mei-friend</name>
+            </application>
          </appInfo>
       </encodingDesc>
       <workList xml:id="workList-1">
@@ -97,6 +100,14 @@
             </respStmt>
             <changeDesc>
                <p>Set the score definition (P0004)</p>
+            </changeDesc>
+         </change>
+         <change n="7" isodate="2026-12-23">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Encode measures</p>
             </changeDesc>
          </change>
       </revisionDesc>
@@ -176,12 +187,28 @@
                      </staff>
                      <staff xml:id="measure-1-staff-2" n="2">
                         <layer xml:id="measure-1-layer-2" n="1">
-                           <mRest xml:id="measure-1-mRest-2"/>
+                           <rest xml:id="p1x1" dur="8"/>
+                           <beam xml:id="p1x2">
+                              <chord xml:id="p1x3" dur="16">
+                                 <note xml:id="p1x4" pname="d" oct="4"/>
+                                 <note xml:id="p1x5" pname="g" oct="4"/>
+                              </chord>
+                              <chord xml:id="p1x6" dur="16">
+                                 <note xml:id="p1x7" pname="d" oct="4"/>
+                                 <note xml:id="p1x8" pname="g" oct="4"/>
+                              </chord>
+                           </beam>
+                           <chord xml:id="p1x9" dur="8">
+                              <note xml:id="p1x10" pname="d" oct="4"/>
+                              <note xml:id="p1x11" pname="f" oct="4" accid="s"/>
+                           </chord>
                         </layer>
                      </staff>
                      <staff xml:id="measure-1-staff-3" n="3">
                         <layer xml:id="measure-1-layer-3" n="1">
-                           <mRest xml:id="measure-1-mRest-3"/>
+                           <note xml:id="b1a" dur="8" pname="g" oct="2"/>
+                           <note xml:id="b1b" dur="8" pname="d" oct="3"/>
+                           <note xml:id="b1c" dur="8" pname="g" oct="3"/>
                         </layer>
                      </staff>
                   </measure>
@@ -223,7 +250,9 @@
                   <measure xml:id="measure-4" n="4" left="rptstart" facs="#zone-1-4">
                      <staff xml:id="measure-4-staff-1" n="1">
                         <layer xml:id="measure-4-layer-1" n="1">
-                           <mRest xml:id="measure-4-mRest-1"/>
+                           <note xml:id="v4a" dur="8" pname="d" oct="5"/>
+                           <note xml:id="v4b" dur="8" pname="d" oct="5"/>
+                           <note xml:id="v4c" dur="8" pname="d" oct="5"/>
                         </layer>
                      </staff>
                      <staff xml:id="measure-4-staff-2" n="2">
@@ -502,7 +531,7 @@
                      <measure xml:id="measure-20" n="20" right="rptend" facs="#zone-2-3">
                         <staff xml:id="measure-20-staff-1" n="1">
                            <layer xml:id="measure-20-layer-1" n="1">
-                              <mRest xml:id="measure-20-mRest-1"/>
+                              <note xml:id="v20" dur="4" dots="1" pname="b" oct="4"/>
                            </layer>
                         </staff>
                         <staff xml:id="measure-20-staff-2" n="2">
@@ -816,7 +845,7 @@
                   <measure xml:id="measure-38" n="38" facs="#zone-2-21">
                      <staff xml:id="measure-38-staff-1" n="1">
                         <layer xml:id="measure-38-layer-1" n="1">
-                           <mRest xml:id="measure-38-mRest-1"/>
+                           <note xml:id="v38" dur="4" dots="1" pname="g" oct="4"/>
                         </layer>
                      </staff>
                      <staff xml:id="measure-38-staff-2" n="2">
