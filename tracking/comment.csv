@@ -1,2 +1,2 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
-b82ec131,P0004,S0001,fail,1,1,,297915765,2026-12-23T13:31:40.873Z,,,"Staff 1 is named ""Singstimme"" on the page.",
+b82ec131,P0004,S0001,fail,1,1,,297915765,2026-12-23T13:31:40.873Z,true,,"Staff 1 is named ""Singstimme"" on the page.",
