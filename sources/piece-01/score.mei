@@ -91,6 +91,14 @@
                <p>Set the score definition (P0004)</p>
             </changeDesc>
          </change>
+         <change n="6" isodate="2026-12-23">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the score definition (P0004)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -146,7 +154,7 @@
                <scoreDef xml:id="scoreDef-1" keysig="2f">
                   <staffGrp xml:id="scoreDef-1-staffGrp-1">
                      <staffDef xml:id="scoreDef-1-staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" meter.count="3" meter.unit="8">
-                        <label xml:id="scoreDef-1-label-1">Voice</label>
+                        <label xml:id="scoreDef-1-label-1">Singstimme</label>
                      </staffDef>
                      <staffGrp xml:id="scoreDef-1-staffGrp-2" symbol="brace" bar.thru="true">
                         <staffDef xml:id="scoreDef-1-staffDef-2" n="2" lines="5" clef.shape="G" clef.line="2" meter.count="3" meter.unit="8">
